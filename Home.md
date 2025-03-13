@@ -1,19 +1,31 @@
-<h1>Proposal</h1>
+**Proposal**
 
-<h3>Project Proposal</h3>
+**Project Proposal**
 
-Group Number - 4
-Naman Rajani
-Richa Nitin Sapre
-Aditi Naik
-Shreya Kumari
+**Group Number** - 4  
+**Members:**  
+- Naman Rajani  
+- Richa Nitin Sapre  
+- Aditi Naik  
+- Shreya Kumari
 
-<h3>App Purpose</h3>
-Our proposal is to make an drive where user can not only upload their photos and documents, they can search by file types or by name as well. With the help of vision api, we will name the person so that if any user try to find someone photo according to name, they can search in it. Also there will be functionality of transfering files one drive to another.
+### **App Purpose**
+Our proposal is to create a cloud storage service where users can upload photos and documents. Users will be able to search for files by file type or name. With the help of a Vision API, we will label the photos with the names of people, so if a user wants to search for a particular person’s photo, they can do so easily. Additionally, the app will have functionality for transferring files from one drive to another.
 
-<h3>Interface</h3>
-This is our login page where user can login to their drive.
-<img width="1032" alt="Screenshot 2025-03-13 at 12 17 18 AM" src="https://github.com/user-attachments/assets/aacf9901-8e21-4906-bd1e-7288e3dccc43" />
+### **Interface**
 
-This is our dashboard where user can see their files based on different file types. Also they can see storage space available and recent uploaded files.
-<img width="1228" alt="Screenshot 2025-03-13 at 12 18 44 AM" src="https://github.com/user-attachments/assets/4f8502eb-439e-4818-931d-c2b931659408" />
+This is our login page where users can log in to their drive.
+
+![Login Page](https://github.com/user-attachments/assets/aacf9901-8e21-4906-bd1e-7288e3dccc43)
+
+This is our dashboard where users can view their files, organized by different file types. They will also be able to see available storage space and recently uploaded files.
+
+![Dashboard](https://github.com/user-attachments/assets/4f8502eb-439e-4818-931d-c2b931659408)
+
+Once users access the dashboard, they will be able to do the following:
+
+1. Upload their files.  
+2. Transfer files to another drive.  
+3. Search for a photo of a particular person by name.  
+4. View files by file type.  
+5. Share any image with their friends.
