@@ -22,13 +22,6 @@ This is our dashboard where users can view their files, organized by different f
 
 ![Dashboard](https://github.com/user-attachments/assets/4f8502eb-439e-4818-931d-c2b931659408)
 
-Once users access the dashboard, they will be able to do the following:
-
-1. Upload their files.  
-2. Transfer files to another drive.  
-3. Search for a photo of a particular person by name.  
-4. View files by file type.  
-5. Share any image with their friends.
 
 ### **Prototype**
 The following is a summary of the primary components:
