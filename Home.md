@@ -24,7 +24,7 @@ This is our dashboard where users can view their files, organized by different f
 
 Figma Link: https://www.figma.com/design/hBXIL2hJ6VfIXaFkXHwLRy/Untitled?node-id=0-1&t=Nm9yIvkuXtdeddVz-1
 
-Flow Chart: https://drive.google.com/file/d/1bIa1NmVZnLafodkkzW8CZrsdCqIB5H4v/view
+Flow Chart: https://drive.google.com/file/d/1ahXV1SDbLuYvFsvPfi5VfM1pezueQRWn/view?usp=drive_link
 
 ### **Prototype**
 The following is a summary of the primary components:
