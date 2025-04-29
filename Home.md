@@ -13,14 +13,11 @@
 Our proposal is to create a cloud storage service where users can upload photos and documents. Users will be able to search for files by file type or name. With the help of a Vision API, we will label the photos with the names of people, so if a user wants to search for a particular person’s photo, they can do so easily. Additionally, the app will have functionality for transferring files from one drive to another.
 
 ### **Interface**
-
-This is our login page where users can log in to their drive.
-
-![Login Page](https://github.com/user-attachments/assets/aacf9901-8e21-4906-bd1e-7288e3dccc43)
-
-This is our dashboard where users can view their files, organized by different file types. They will also be able to see available storage space and recently uploaded files.
-
-![Dashboard](https://github.com/user-attachments/assets/4f8502eb-439e-4818-931d-c2b931659408)
+![WhatsApp Image 2025-04-29 at 15 30 27](https://github.com/user-attachments/assets/b0bddbb3-2a0f-45eb-9378-fa276fd2cc1c)
+![WhatsApp Image 2025-04-29 at 15 30 52](https://github.com/user-attachments/assets/36b65fe2-154c-4ad3-ad55-fa2d621caecc)
+![WhatsApp Image 2025-04-29 at 15 31 14](https://github.com/user-attachments/assets/eaaf9a0f-b524-44de-bd2f-93764b480f6c)
+![WhatsApp Image 2025-04-29 at 15 31 22](https://github.com/user-attachments/assets/7ad0fce4-412e-45d8-9cdd-e62077a59210)
+![WhatsApp Image 2025-04-29 at 15 31 32](https://github.com/user-attachments/assets/b3e86fdf-8c16-4881-a256-4d2684853cca)
 
 Figma Link: https://www.figma.com/design/hBXIL2hJ6VfIXaFkXHwLRy/Untitled?node-id=0-1&t=Nm9yIvkuXtdeddVz-1
 
