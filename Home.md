@@ -35,6 +35,7 @@ The following is a summary of the primary components:
 4. **Search Functionality**: Users can search for specific files or images by name or file type, including photos tagged with people’s names via the Vision API.
 5. **File Transfer Feature**: Facilitates transferring files between different cloud drives.
 6. **Sharing Option**: Users can share images or files with their friends directly from the dashboard.
+7. **Gemini for caption**: Image captions were generated using Google's Gemini AI model to provide accurate and context-aware descriptions.
 
 ### **Code Links**
 embedding service code: https://github.com/Naman16rajani/websystem-fastapi<br/>
@@ -42,3 +43,21 @@ code: https://github.com/sk-who/Project-2---EaseDrive
 
 ### **Google Analytics**
 ![WhatsApp Image 2025-04-29 at 11 12 56](https://github.com/user-attachments/assets/a3863270-635f-40af-8b17-4609ca1946d7)
+![WhatsApp Image 2025-04-29 at 14 58 06](https://github.com/user-attachments/assets/50af4004-02bf-4b8e-9bea-056b0b199e0d)
+![WhatsApp Image 2025-04-29 at 14 58 51](https://github.com/user-attachments/assets/b4d02f58-c168-4410-837b-d3c04d701be8)
+
+### **Vercel Analytics**
+![WhatsApp Image 2025-04-29 at 14 56 53](https://github.com/user-attachments/assets/79ccdbf0-6192-4251-a823-ac1064f82bb2)
+![WhatsApp Image 2025-04-29 at 14 57 14](https://github.com/user-attachments/assets/da32ed26-36ba-4fb5-abc8-d2228bb54954)
+
+### **Appwrite database usage**
+![WhatsApp Image 2025-04-29 at 15 01 37](https://github.com/user-attachments/assets/36978bd1-e1af-448f-be6d-377ca7a35219)
+
+### **Tag database**
+![WhatsApp Image 2025-04-29 at 15 02 22](https://github.com/user-attachments/assets/f39b86c9-531a-4b5e-8c76-6bb5f96cf05c)
+
+### **User database**
+![WhatsApp Image 2025-04-29 at 15 02 43](https://github.com/user-attachments/assets/22b7e209-2c04-4b28-b1ae-a1c8f328ccfa)
+
+### **File database**
+![WhatsApp Image 2025-04-29 at 15 03 13](https://github.com/user-attachments/assets/a811ff3d-1644-499d-97a2-a39a75783fbe)
