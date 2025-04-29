@@ -39,3 +39,6 @@ The following is a summary of the primary components:
 ### **Code Links**
 embedding service code: https://github.com/Naman16rajani/websystem-fastapi<br/>
 code: https://github.com/sk-who/Project-2---EaseDrive
+
+### **Google Analytics**
+![WhatsApp Image 2025-04-29 at 11 12 56](https://github.com/user-attachments/assets/a3863270-635f-40af-8b17-4609ca1946d7)
