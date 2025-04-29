@@ -35,3 +35,7 @@ The following is a summary of the primary components:
 4. **Search Functionality**: Users can search for specific files or images by name or file type, including photos tagged with people’s names via the Vision API.
 5. **File Transfer Feature**: Facilitates transferring files between different cloud drives.
 6. **Sharing Option**: Users can share images or files with their friends directly from the dashboard.
+
+### **Code Links**
+embedding service code: https://github.com/Naman16rajani/websystem-fastapi<br/>
+code: https://github.com/sk-who/Project-2---EaseDrive
