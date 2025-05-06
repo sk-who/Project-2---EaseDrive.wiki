@@ -2,6 +2,12 @@ Figma Link: https://www.figma.com/design/hBXIL2hJ6VfIXaFkXHwLRy/Untitled?node-id
 
 Flow Chart: https://drive.google.com/file/d/1ahXV1SDbLuYvFsvPfi5VfM1pezueQRWn/view?usp=drive_link
 
+### **Vertex AI dashboard**
+![WhatsApp Image 2025-05-05 at 20 05 12](https://github.com/user-attachments/assets/200fc217-f130-4f01-af63-83303da1162b)
+
+### **App Runner dashboard**
+![WhatsApp Image 2025-05-05 at 20 04 46](https://github.com/user-attachments/assets/aa76f429-4bc8-4b88-bdc9-049d0ca408c8)
+
 ### **Google Analytics**
 ![WhatsApp Image 2025-04-29 at 11 12 56](https://github.com/user-attachments/assets/a3863270-635f-40af-8b17-4609ca1946d7)
 ![WhatsApp Image 2025-04-29 at 14 58 06](https://github.com/user-attachments/assets/50af4004-02bf-4b8e-9bea-056b0b199e0d)
